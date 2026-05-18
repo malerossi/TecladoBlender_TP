@@ -544,8 +544,8 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 534669902}
-  m_LocalRotation: {x: -0.0032109395, y: 0.8950017, z: -0.4460047, w: -0.0064433515}
-  m_LocalPosition: {x: 7.4185915, y: 12.038778, z: 7.129895}
+  m_LocalRotation: {x: -0.0010381897, y: 0.923066, z: -0.3846321, w: -0.0024915047}
+  m_LocalPosition: {x: 7.72592, y: 9.448885, z: 5.918869}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
@@ -992,6 +992,51 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fc10281f565e4fe45951f696bae4b1de, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!1 &1441985380
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1441985382}
+  - component: {fileID: 1441985381}
+  m_Layer: 0
+  m_Name: KeyBoardMANAGER
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1441985381
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1441985380}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 90f4355882efb6f40a3177765a95c329, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  keys: []
+  aleatorio: []
+--- !u!4 &1441985382
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1441985380}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 7.713252, y: 7.082196, z: 3.5721123}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 3
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1477309546 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 100006, guid: 03daeaf7743751643b4e06e79a51f0a0,
